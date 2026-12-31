@@ -40,7 +40,7 @@ const skillCategories = [
   {
     title: "AI Automations",
     icon: <Bot className="size-6" />,
-    skills: ["MCP", "NLP", "watsonx", "Machine Learning", "docling", "RAG", "Ollama", "Langchain", "Copilot", "Langflow"],
+    skills: ["MCP", "NLP", "watsonx", "Machine Learning", "docling", "RAG", "Ollama", "Langchain", "Copilot", "Langflow", "Grok Bot", "Codex", "Google Antigravity", "IBM Bob", "OpenCode", "Claude Code"],
     description: "Implementing LLM solutions and automation workflows to solve complex business problems.",
   },
   {
